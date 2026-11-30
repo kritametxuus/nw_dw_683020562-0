@@ -5,4 +5,4 @@ northwind_dw:
     dev:
       type: duckdb
       path: northwind_dw.duckdb
-      threads: 1
+      threads: 1 
