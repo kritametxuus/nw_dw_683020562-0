@@ -13,7 +13,7 @@ select
     p.product_code,
     p.product_name,
     p.description,
-    coalesce(s.supplier_company, 'N/A')
+    coalesce(s.supplier_company, 'N/A')           as supplier_company,
     p.standard_cost,
     p.list_price,
     p.reorder_level,
